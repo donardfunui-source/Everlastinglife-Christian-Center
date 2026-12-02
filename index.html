@@ -7,7 +7,7 @@
 <meta name="description" content="Everlasting Life Christian Center is a multicultural church in Columbia, Maryland, led by Apostle Samuel Fatoki and Prophet Marcia Fatoki. Sunday School 10:00am, Sunday Worship 11:00am, Friday Miracle Service 7:30pm.">
 <link rel="canonical" href="https://everlastinglife.org/">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#21103a">
+<meta name="theme-color" content="#3b1a6b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Everlasting Life Christian Center">
 <meta property="og:title" content="Everlasting Life Christian Center | Church in Columbia, MD">
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>.pg[hidden]{display:none!important}
-:root{--plum:#21103a;--plum2:#341a5c;--violet:#5d3591;--lav:#efe9f7;--gold:#c79a3a;--gold2:#e2c16e;--cream:#fbf8f2;--ink:#1d1628;--muted:#5c536c;--line:#e6e0ee;--white:#fff;--shadow:0 10px 30px rgba(33,16,58,.12);--shadow2:0 18px 44px rgba(33,16,58,.22);--max:1240px;--ff-h:'Cormorant Garamond',Georgia,serif;--ff-b:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+:root{--plum:#3b1a6b;--plum2:#4c2487;--deep:#2a1150;--violet:#6a3db0;--lav:#f4effa;--gold:#d4a017;--gold2:#f2c94c;--goldtx:#a87a07;--cream:#fbf8f3;--ink:#1d1628;--muted:#5c536c;--line:#e6e0ee;--white:#fff;--shadow:0 10px 30px rgba(59,26,107,.12);--shadow2:0 18px 44px rgba(59,26,107,.22);--max:1240px;--ff-h:'Cormorant Garamond',Georgia,serif;--ff-b:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--ff-b);font-size:17px;line-height:1.7;color:var(--ink);background:var(--white)}
@@ -40,7 +40,10 @@ p{margin:0 0 1.1em}
 .bg-cream{background:var(--cream)}.bg-lav{background:var(--lav)}.bg-plum{background:var(--plum);color:#e9e2f3}
 .bg-plum h2,.bg-plum h3{color:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:.6em;font-family:var(--ff-b);font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
-.eyebrow::before{content:"";width:34px;height:2px;background:currentColor}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+.eyebrow{color:var(--goldtx)}
+.bg-plum .eyebrow,.cta .eyebrow,.visit .info .eyebrow,.calling .a .eyebrow,.side .eyebrow,.msg .eyebrow,.banner .eyebrow,.hero .eyebrow,.gc-head .eyebrow{color:var(--gold2)}
+.bg-plum,.cta,.msg,.visit .info,.calling .a,.side{background-image:radial-gradient(circle at 85% 0%,rgba(122,74,196,.5),transparent 55%)}
 .center{text-align:center}.center .eyebrow{justify-content:center}
 .lead{font-size:1.15rem;color:var(--muted);max-width:760px}
 .center .lead{margin-left:auto;margin-right:auto}
@@ -61,7 +64,7 @@ p{margin:0 0 1.1em}
 .btns{display:flex;flex-wrap:wrap;gap:14px}
 .center .btns{justify-content:center}
 /* top bar + header */
-.topbar{background:var(--plum);color:#d9cfe9;font-size:.82rem}
+.topbar{background:var(--deep);color:#d9cfe9;font-size:.82rem}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:42px;flex-wrap:wrap}
 .topbar a{color:#d9cfe9}.topbar a:hover{color:var(--gold2)}
 .tb-l,.tb-r{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
@@ -69,7 +72,7 @@ p{margin:0 0 1.1em}
 .tb-r a{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center}
 .tb-r .ic{width:16px;height:16px}
 header.site{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line);transition:box-shadow .3s}
-header.site.scrolled{box-shadow:0 8px 30px rgba(33,16,58,.14)}
+header.site.scrolled{box-shadow:0 8px 30px rgba(59,26,107,.14)}
 .hdr{transition:min-height .35s ease}
 header.site.scrolled .hdr{min-height:68px}
 header.site.scrolled .brand img{width:46px;height:46px}
@@ -97,7 +100,7 @@ nav.main .btn::after{display:none}
 .slide{position:absolute;inset:0;background-size:cover;background-position:right center;opacity:0;transition:opacity 1.6s ease;will-change:opacity,transform}
 .slide.on{opacity:1;animation:kenburns 9s ease-out forwards}
 @keyframes kenburns{from{transform:scale(1.14) translateX(2%)}to{transform:scale(1) translateX(0)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,10,42,.95) 0%,rgba(33,16,58,.84) 36%,rgba(33,16,58,.3) 66%,rgba(33,16,58,0) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(34,13,66,.95) 0%,rgba(59,26,107,.84) 36%,rgba(59,26,107,.3) 66%,rgba(59,26,107,0) 100%)}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 20% 110%,rgba(199,154,58,.28),transparent 45%)}
 .hero .wrap{position:relative;z-index:2;padding-top:80px;padding-bottom:120px}
 .hero-txt{max-width:640px}
@@ -143,7 +146,7 @@ nav.main .btn::after{display:none}
 /* page banner */
 .banner{position:relative;width:100%;min-height:min(52vw,520px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--plum)}
 .banner-bg{position:absolute;inset:0;background-size:cover;background-position:center}
-.banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(23,10,42,.95) 0%,rgba(33,16,58,.7) 45%,rgba(33,16,58,.35) 100%)}
+.banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(34,13,66,.95) 0%,rgba(59,26,107,.7) 45%,rgba(59,26,107,.35) 100%)}
 .banner .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:64px}
 .banner h1{color:#fff;margin-bottom:.2em}
 .banner p{color:#e2d8f0;max-width:680px;font-size:1.12rem;margin:0}
@@ -209,10 +212,10 @@ nav.main .btn::after{display:none}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .tile{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;color:#fff;background:var(--plum)}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s ease,filter .6s}
-.tile::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(23,10,42,.95) 0%,rgba(33,16,58,.45) 50%,rgba(33,16,58,.1) 100%);transition:background .5s}
+.tile::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(34,13,66,.95) 0%,rgba(59,26,107,.45) 50%,rgba(59,26,107,.1) 100%);transition:background .5s}
 .tile::after{content:"";position:absolute;inset:14px;z-index:2;border:1px solid rgba(226,193,110,0);transition:border-color .5s,inset .5s}
 .tile:hover img{transform:scale(1.1);filter:saturate(1.15)}
-.tile:hover::before{background:linear-gradient(0deg,rgba(33,16,58,.97) 0%,rgba(93,53,145,.6) 60%,rgba(93,53,145,.3) 100%)}
+.tile:hover::before{background:linear-gradient(0deg,rgba(59,26,107,.97) 0%,rgba(93,53,145,.6) 60%,rgba(93,53,145,.3) 100%)}
 .tile:hover::after{border-color:rgba(226,193,110,.8);inset:10px}
 .tl-in{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:28px 26px}
 .tl-in small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
@@ -345,7 +348,7 @@ nav.main .btn::after{display:none}
 .gallery button::after{content:"";position:absolute;inset:0;border:3px solid var(--gold);opacity:0;transition:opacity .3s}
 .gallery button:hover::after{opacity:1}
 /* lightbox */
-.lb{position:fixed;inset:0;z-index:500;background:rgba(14,6,26,.94);display:none;align-items:center;justify-content:center;padding:60px 70px}
+.lb{position:fixed;inset:0;z-index:500;background:rgba(30,11,58,.94);display:none;align-items:center;justify-content:center;padding:60px 70px}
 .lb.on{display:flex}
 .lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .lb button{position:absolute;background:var(--gold);color:var(--plum);border:0;width:52px;height:52px;font-size:1.5rem;cursor:pointer;border-radius:0;transition:background .3s;font-weight:800}
@@ -439,7 +442,7 @@ nav.main .btn::after{display:none}
 .give-box{background:#fff;box-shadow:var(--shadow2);padding:14px;min-height:640px}
 .give-box iframe{width:100%;min-height:640px;border:0;display:block}
 /* footer */
-footer.site{background:#170a2b;color:#bfb2d4;font-size:.95rem}
+footer.site{background:var(--deep);color:#bfb2d4;font-size:.95rem}
 .f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;padding:80px 0 56px}
 .f-logo{display:inline-flex;background:#fff;padding:10px;margin-bottom:20px;transition:transform .4s}
 .f-logo:hover{transform:rotate(-4deg)}
@@ -474,7 +477,7 @@ footer ul a{transition:all .3s;display:inline-block}
  nav.main .btn{margin:24px 0 0;color:var(--plum);border-bottom:0}
  .burger{display:block;z-index:200}
  .nav-open .burger{position:fixed;right:24px;top:62px}
- .scrim{position:fixed;inset:0;background:rgba(14,6,26,.55);z-index:95;opacity:0;pointer-events:none;transition:opacity .4s}
+ .scrim{position:fixed;inset:0;background:rgba(30,11,58,.55);z-index:95;opacity:0;pointer-events:none;transition:opacity .4s}
  .nav-open .scrim{opacity:1;pointer-events:auto}
  .grid4,.socials,.strip-grid,.tiles,.ways{grid-template-columns:repeat(2,1fr)}
  .give-grid{grid-template-columns:1fr 460px;gap:44px}
@@ -506,7 +509,7 @@ footer ul a{transition:all .3s;display:inline-block}
  .split-img img{height:auto;aspect-ratio:4/3}
  .split-img{margin:0 24px 24px 0}
  .split-img.left{margin:0 0 24px 24px}
- .hero::before{background:linear-gradient(0deg,rgba(23,10,42,.95) 0%,rgba(33,16,58,.78) 55%,rgba(33,16,58,.35) 100%)}
+ .hero::before{background:linear-gradient(0deg,rgba(34,13,66,.95) 0%,rgba(59,26,107,.78) 55%,rgba(59,26,107,.35) 100%)}
  .hero{align-items:flex-end;min-height:760px}
  .slide{background-position:78% center}
  .dots{right:auto;left:24px;bottom:84px}
@@ -555,7 +558,7 @@ footer ul a{transition:all .3s;display:inline-block}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="topbar"><div class="wrap">
- <div class="tb-l"><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Sunday Worship 11:00am</span><span class="hide-sm"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Sunday School 10:00am</span><span class="hide-sm"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Friday Miracle Service 7:30pm</span><a href="tel:+13017767770"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span> (301) 776-7770</a></div>
+ <div class="tb-l"><a href="tel:+13017767770"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span> (301) 776-7770</a><a class="hide-sm" href="mailto:info@everlastinglife.org"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></span> info@everlastinglife.org</a><span class="hide-sm"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span> Columbia, MD</span></div>
  <div class="tb-r"><a href="https://www.facebook.com/everlastinglifeusa" target="_blank" rel="noopener" aria-label="Facebook"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></span></a><a href="https://www.instagram.com/everlastinglifecc/" target="_blank" rel="noopener" aria-label="Instagram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8.2c-.1-1.6-.4-3-1.6-4.2S17.4 2.5 15.8 2.4C14.2 2.3 9.8 2.3 8.2 2.4 6.6 2.5 5.2 2.8 4 4S2.5 6.6 2.4 8.2c-.1 1.6-.1 6 0 7.6.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6 .1 7.6 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6 0-7.6zm-2 9.4a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.2.4s-4.1.1-5.2-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.2s-.1-4.1.4-5.2a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.2-.4s4.1-.1 5.2.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.2s.1 4.1-.4 5.2z"/></svg></span></a><a href="https://twitter.com/ELCC_Ministries" target="_blank" rel="noopener" aria-label="X (Twitter)"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></span></a><a href="https://www.youtube.com/channel/UCSyRebOQ-xezjt1BA8MX2bw" target="_blank" rel="noopener" aria-label="YouTube"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg></span></a></div>
 </div></div>
 <header class="site"><div class="wrap hdr">
@@ -588,7 +591,7 @@ footer ul a{transition:all .3s;display:inline-block}
   <div class="btns"><a class="btn btn-gold" href="/about-us/#prophet">Read Her Story <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a><a class="btn btn-line" href="/contact-us/">Send a Prayer Request</a></div>
  </div>
 </div></div>
-<div class="dots" aria-label="Choose slide"><button class="on" aria-label="Slide 1"></button><button class="" aria-label="Slide 2"></button><button class="" aria-label="Slide 3"></button></div><span class="scrolldown" aria-hidden="true"></span></section>
+<div class="dots" aria-label="Choose slide"><button class="on" aria-label="Slide 1"></button><button class="" aria-label="Slide 2"></button><button class="" aria-label="Slide 3"></button></div></section>
 
 <div class="strip"><div class="wrap"><div class="strip-grid">
  <div class="strip-item"><div class="strip-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4.5c-1.8-.6-3.6-.8-5.5-.8-1.6 0-3.1.4-3.5.8-.4-.4-1.9-.8-3.5-.8-1.9 0-3.7.2-5.5.8V20c1.8-.6 3.6-.8 5.5-.8 1.6 0 3.1.4 3.5.8.4-.4 1.9-.8 3.5-.8 1.9 0 3.7.2 5.5.8V4.5zM11 17.6c-1-.4-2.1-.4-3-.4-1.4 0-2.7.1-4 .4V6c1.3-.4 2.6-.5 4-.5 1 0 2.2.2 3 .6v11.5zm9 0c-1.3-.3-2.6-.4-4-.4-.9 0-2 0-3 .4V6.1c.8-.4 2-.6 3-.6 1.4 0 2.7.1 4 .5v11.6z"/></svg></span></div><div><h3>Sunday School</h3><p><strong>Every Sunday, 10:00am</strong><br>Bible Study before worship</p></div></div>
@@ -597,18 +600,21 @@ footer ul a{transition:all .3s;display:inline-block}
  <div class="strip-item"><div class="strip-ic"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span></div><div><h3>Find Us</h3><p><strong>8930 Old Annapolis Rd., Suite G</strong><br>Columbia, MD 21045</p></div></div>
 </div></div></div>
 
-<section class="sec"><div class="wrap grid2 fill">
- <div class="split-img rv"><div class="frame"><img src="https://everlastinglife.org/wp-content/uploads/2024/02/Dad-newbuilding2024-761x1024.jpg" alt="Apostle Samuel Fatoki ministering at Everlasting Life Christian Center" width="761" height="1024" loading="lazy"></div></div>
- <div class="rv"><span class="eyebrow">Our Purpose</span><h2>Making disciples of all nations</h2>
-  <p class="lead">Our purpose is to worship and exalt God, encourage Christians toward spiritual maturity and evangelize the world for Christ.</p>
-  <div class="verse light">Go therefore and make disciples of all nations, baptizing them in the name of the Father and the Son and the Holy Spirit, teaching them to observe all things that I have commanded you; and lo, I am with you always, even to the end of the age.<cite>Matthew 28:19-20 (NKJV)</cite></div>
- </div>
+<section class="sec"><div class="wrap">
+ <div class="sec-head center rv"><span class="eyebrow">Coming Up This December</span><h2>Upcoming Events</h2></div>
+ <div class="evs three"><article class="ev rv"><a class="poster" href="/events/"><img src="https://everlastinglife.org/wp-content/uploads/2026/11/Standing-on-the-Promises-of-God-2.jpg" alt="My Season of Supernatural Fruitfulness Has Come poster" width="1920" height="1080" loading="lazy"><span class="dt"><b>04</b><span>Dec</span></span></a><div class="bd"><h3>My Season of Supernatural Fruitfulness Has Come</h3><div class="when"><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Friday, December 4, 2026</span><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> 7:30pm</span></div><p>An evening of teaching, preaching and fire prayer.</p><a class="more" href="/events/">Event Details <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></article><article class="ev rv"><a class="poster" href="/events/"><img src="https://everlastinglife.org/wp-content/uploads/2026/11/Supernatural.jpg" alt="Supernatural Elevation Conference poster" width="1920" height="1080" loading="lazy"><span class="dt"><b>11</b><span>Dec</span></span></a><div class="bd"><h3>Supernatural Elevation Conference</h3><div class="when"><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> December 11 to 13, 2026</span><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Fri 7pm, Sat 6pm, Sun 11am</span></div><p>With Apostle Samuel Fatoki, Prophet Marcia Fatoki and Dr. Francis Myles.</p><a class="more" href="/events/">Event Details <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></article><article class="ev rv"><a class="poster" href="/events/"><img src="https://everlastinglife.org/wp-content/uploads/2026/11/Celebration-Service.jpg" alt="Christmas Service and Celebration poster" width="1920" height="1080" loading="lazy"><span class="dt"><b>20</b><span>Dec</span></span></a><div class="bd"><h3>Christmas Service and Celebration</h3><div class="when"><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Sunday, December 20, 2026</span><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> 11:00am</span></div><p>Celebration, food and fun following the worship service.</p><a class="more" href="/events/">Event Details <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></article></div>
+ <div class="center rv" style="margin-top:44px"><a class="btn btn-plum" href="/events/">View All Events <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div>
 </div></section>
 
 <section class="sec bg-cream"><div class="wrap">
- <div class="sec-head center rv"><span class="eyebrow">Our Vision</span><h2>Reconcile. Restore. Teach. Release.</h2>
- <p class="lead">Our vision is to reconcile the world to Jesus Christ, not imputing their trespasses, restoring people spiritually, mentally, emotionally, financially and physically. We build strong families and individuals and meet the needs of God's people through the Word of God.</p></div>
- <div class="grid4">
+ <div class="grid2 fill">
+  <div class="split-img rv"><div class="frame"><img src="https://everlastinglife.org/wp-content/uploads/2024/02/Dad-newbuilding2024-761x1024.jpg" alt="Apostle Samuel Fatoki ministering at Everlasting Life Christian Center" width="761" height="1024" loading="lazy"></div></div>
+  <div class="rv"><span class="eyebrow">Our Purpose &amp; Vision</span><h2>Making disciples of all nations</h2>
+   <p class="lead">Our purpose is to worship and exalt God, encourage Christians toward spiritual maturity and evangelize the world for Christ. Our vision is to reconcile the world to Jesus Christ, restoring people spiritually, mentally, emotionally, financially and physically.</p>
+   <div class="verse">Go therefore and make disciples of all nations, baptizing them in the name of the Father and the Son and the Holy Spirit, teaching them to observe all things that I have commanded you; and lo, I am with you always, even to the end of the age.<cite>Matthew 28:19-20 (NKJV)</cite></div>
+  </div>
+ </div>
+ <div class="grid4" style="margin-top:72px">
   <div class="card rv"><span class="num">01</span><h3>Reconcile</h3><p>Bringing people back to God through Jesus Christ.</p><span class="ref">2 Corinthians 5:18</span></div>
   <div class="card rv"><span class="num">02</span><h3>Restore</h3><p>Healing the broken in spirit, mind, body and finances.</p><span class="ref">Luke 4:18</span></div>
   <div class="card rv"><span class="num">03</span><h3>Teach</h3><p>Grounding every believer in the Word of God.</p><span class="ref">Matthew 28:20</span></div>
@@ -619,27 +625,18 @@ footer ul a{transition:all .3s;display:inline-block}
 <section class="sec"><div class="wrap">
  <div class="pastor rv">
   <div class="ph"><img src="https://everlastinglife.org/wp-content/uploads/2024/02/MomandDad-pink.jpg" alt="Apostle Samuel Fatoki and Prophet Marcia Fatoki, Senior Pastors" width="960" height="960" loading="lazy"></div>
-  <div class="tx"><span class="eyebrow">Senior Pastors</span><h2>Apostle Samuel Fatoki &amp; Prophet Marcia Fatoki</h2>
-   <p>Together they founded Everlasting Life Christian Center in Maryland in 2002. Today the ministry has churches in Maryland, Virginia, Nigeria and Ghana.</p>
-   <p>Apostle Samuel is known as an exceptional teacher of God's Word who carries an anointing of miracles with signs following. Prophet Marcia is an international speaker with a passion to see the lost saved, healed and delivered.</p>
-   <div class="btns" style="margin-top:10px"><a class="btn btn-plum" href="/about-us/">Read Their Story <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></div>
+  <div class="tx"><span class="eyebrow">Welcome</span><h2>You are welcome at Everlasting Life</h2>
+   <p class="lead">We are a multicultural church family where no two services are the same, and where lives are restored, refreshed, revived and reconnected to God.</p>
+   <p>Apostle Samuel Fatoki and Prophet Marcia Fatoki founded Everlasting Life Christian Center in Maryland in 2002. Today the ministry has churches in Maryland, Virginia, Nigeria and Ghana.</p>
+   <div class="btns" style="margin-top:10px"><a class="btn btn-plum" href="/about-us/">Meet Our Pastors <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></div>
  </div>
 </div></section>
 
-<section class="sec bg-lav"><div class="wrap grid2">
- <div class="rv"><span class="eyebrow">Our Church Family</span><h2>We are all about people, because God is all about people</h2>
-  <p class="lead">One of the ways we express our love for God is through our love for people. We help each person who comes to our church grow in their relationship with the Lord.</p>
-  <p>At Everlasting Life Christian Center, real miracles happen regularly, deliverance is commonplace for the spiritually oppressed, and no two services are the same.</p>
-  <div class="btns"><a class="btn btn-plum" href="/ministries/">Find Your Ministry <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a><a class="btn btn-line dark" href="/faith/">What We Believe</a></div></div>
- <div class="mosaic rv">
-  <figure><img src="https://everlastinglife.org/wp-content/uploads/2020/08/91033134_2910428272380370_2033209106717736960_o-768x768.jpg" alt="Members praying together during a service" loading="lazy" width="768" height="768"></figure>
-  <figure><img src="https://everlastinglife.org/wp-content/uploads/2023/12/ALA00825-1-768x768.jpg" alt="Congregation worshipping at Everlasting Life Christian Center" loading="lazy" width="768" height="768"></figure>
-  <figure><img src="https://everlastinglife.org/wp-content/uploads/elementor/thumbs/ALA01324-scaled-qgoayy89vcjbdp098wsh4it2w9s9opnkhka4slouio.jpg" alt="Church members celebrating in praise" loading="lazy" width="768" height="768"></figure>
- </div>
-</div></section>
 
-<section class="sec"><div class="wrap">
- <div class="sec-head center rv"><span class="eyebrow">Start Here</span><h2>Grow with us</h2><p class="lead">Our goal is for each member to be active in ministry. People bloom when they are serving God.</p></div>
+
+
+<section class="sec bg-lav"><div class="wrap">
+ <div class="sec-head center rv"><span class="eyebrow">Our Church Family</span><h2>Grow with us</h2><p class="lead">We are all about people, because God is all about people. Our goal is for each member to be active in ministry, because people bloom when they are serving God.</p></div>
  <div class="tiles">
   <a class="tile rv" href="/faith/"><img src="https://images.unsplash.com/photo-1469228252629-cbe7cb7db2c8?auto=format&fit=crop&w=1200&q=75" alt="Open Bible" loading="lazy"><span class="tl-in"><small>Our Faith</small><b>What We Believe</b><em>Tenets and Articles of Faith, firmly rooted in Scripture <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></em></span></a>
   <a class="tile rv" href="/ministries/"><img src="https://everlastinglife.org/wp-content/uploads/2025/11/PVM07041.jpg" alt="Everlasting Life Christian Center members" loading="lazy"><span class="tl-in"><small>Serve</small><b>Join a Ministry</b><em>15 ministry teams, from Children's to Praise and Worship <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></em></span></a>
@@ -657,11 +654,8 @@ footer ul a{transition:all .3s;display:inline-block}
  </div>
 </div></section>
 
-<section class="sec bg-cream"><div class="wrap">
- <div class="sec-head center rv"><span class="eyebrow">Coming Up This December</span><h2>Upcoming Events</h2></div>
- <div class="evs three"><article class="ev rv"><a class="poster" href="/events/"><img src="https://everlastinglife.org/wp-content/uploads/2026/11/Standing-on-the-Promises-of-God-2.jpg" alt="My Season of Supernatural Fruitfulness Has Come poster" width="1920" height="1080" loading="lazy"><span class="dt"><b>04</b><span>Dec</span></span></a><div class="bd"><h3>My Season of Supernatural Fruitfulness Has Come</h3><div class="when"><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Friday, December 4, 2026</span><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> 7:30pm</span></div><p>An evening of teaching, preaching and fire prayer.</p><a class="more" href="/events/">Event Details <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></article><article class="ev rv"><a class="poster" href="/events/"><img src="https://everlastinglife.org/wp-content/uploads/2026/11/Supernatural.jpg" alt="Supernatural Elevation Conference poster" width="1920" height="1080" loading="lazy"><span class="dt"><b>11</b><span>Dec</span></span></a><div class="bd"><h3>Supernatural Elevation Conference</h3><div class="when"><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> December 11 to 13, 2026</span><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Fri 7pm, Sat 6pm, Sun 11am</span></div><p>With Apostle Samuel Fatoki, Prophet Marcia Fatoki and Dr. Francis Myles.</p><a class="more" href="/events/">Event Details <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></article><article class="ev rv"><a class="poster" href="/events/"><img src="https://everlastinglife.org/wp-content/uploads/2026/11/Celebration-Service.jpg" alt="Christmas Service and Celebration poster" width="1920" height="1080" loading="lazy"><span class="dt"><b>20</b><span>Dec</span></span></a><div class="bd"><h3>Christmas Service and Celebration</h3><div class="when"><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> Sunday, December 20, 2026</span><span><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg></span> 11:00am</span></div><p>Celebration, food and fun following the worship service.</p><a class="more" href="/events/">Event Details <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div></article></div>
- <div class="center rv" style="margin-top:44px"><a class="btn btn-plum" href="/events/">View All Events <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div>
-</div></section>
+<section class="cta"><div class="cta-bg" style="background-image:url('https://everlastinglife.org/wp-content/uploads/2025/11/PVM07041.jpg')"></div><div class="wrap rv">
+<span class="eyebrow">Everlasting Life Christian Center</span><h2>Partner with what God is doing</h2><p>Your tithes and offerings support worship, outreach and the work of the ministry at Everlasting Life Christian Center.</p><div class="btns" style="justify-content:center"><a class="btn btn-gold" href="/give/">Give Online <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.4 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.4z"/></svg></span></a><a class="btn btn-line" href="/contact-us/">Send a Prayer Request</a></div></div></section>
 <section class="sec bg-cream" id="visit"><div class="wrap">
 <div class="visit rv">
  <div class="info"><span class="eyebrow">Plan Your Visit</span><h2>Visit Us</h2><p>Join us in person for Sunday worship in Columbia, Maryland, or online for our Friday night service.</p>
@@ -674,8 +668,6 @@ footer ul a{transition:all .3s;display:inline-block}
   <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=8930+Old+Annapolis+Rd+Suite+G+Columbia+MD+21045" target="_blank" rel="noopener">Get Directions <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg></span></a></div>
  <iframe src="https://maps.google.com/maps?q=8930%20Old%20Annapolis%20Rd.%20Columbia%2C%20MD%2021045&t=m&z=15&output=embed&iwloc=near" title="Map to Everlasting Life Christian Center, 8930 Old Annapolis Rd, Columbia, MD" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div></div></section>
-<section class="cta"><div class="cta-bg" style="background-image:url('https://everlastinglife.org/wp-content/uploads/2025/11/PVM07041.jpg')"></div><div class="wrap rv">
-<span class="eyebrow">Everlasting Life Christian Center</span><h2>Partner with what God is doing</h2><p>Your tithes and offerings support worship, outreach and the work of the ministry at Everlasting Life Christian Center.</p><div class="btns" style="justify-content:center"><a class="btn btn-gold" href="/give/">Give Online <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.4 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.4z"/></svg></span></a><a class="btn btn-line" href="/contact-us/">Send a Prayer Request</a></div></div></section>
 </div>
 
 <div class="pg" data-path="/about-us/" data-slug="about-us" data-title="About Us | Apostle Samuel &amp; Prophet Marcia Fatoki | Everlasting Life Christian Center" data-desc="Meet Apostle Samuel Fatoki, PhD and Prophet Marcia Fatoki, founders of Everlasting Life Christian Center in Maryland since 2002, with churches in Maryland, Virginia, Nigeria and Ghana." hidden>
