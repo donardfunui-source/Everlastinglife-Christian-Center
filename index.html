@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Everlasting Life Christian Center | Church in Columbia, MD</title>
 <meta name="description" content="Everlasting Life Christian Center is a multicultural church in Columbia, Maryland, led by Apostle Samuel Fatoki and Prophet Marcia Fatoki. Sunday School 10:00am, Sunday Worship 11:00am, Friday Miracle Service 7:30pm.">
 <link rel="canonical" href="https://everlastinglife.org/">
@@ -16,7 +16,13 @@
 <meta property="og:image" content="https://everlastinglife.org/wp-content/uploads/2023/08/Mom-Dad-Artboard-1.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@ELCC_Ministries">
-<link rel="icon" href="https://everlastinglife.org/wp-content/uploads/2020/08/ELL-logo-300x300.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Everlasting Life">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -250,6 +256,40 @@ nav.main .btn::after{display:none}
 .pv-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .pv-form{background:#fff;box-shadow:var(--shadow2);border-top:5px solid var(--gold)}
 .pv-form .form{box-shadow:none}
+/* ===== app experience (phones and installed app) ===== */
+.tabbar,.inst{display:none}
+html{-webkit-tap-highlight-color:transparent}
+@media (max-width:768px){
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:140;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(59,26,107,.1);padding-bottom:env(safe-area-inset-bottom)}
+ .tabbar a,.tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:64px;border:0;background:none;color:var(--muted);font:inherit;font-size:.68rem;font-weight:800;letter-spacing:.02em;cursor:pointer;position:relative;transition:color .2s}
+ .tabbar .ic{width:23px;height:23px;transition:transform .25s}
+ .tabbar a.active{color:var(--plum)}
+ .tabbar a.active::before{content:"";position:absolute;top:0;left:22%;right:22%;height:3px;background:var(--gold)}
+ .tabbar a:active .ic,.tabbar button:active .ic{transform:scale(.86)}
+ .tabbar .tb-give{color:var(--goldtx)}
+ .tabbar .tb-give.active{color:var(--plum)}
+ .totop{bottom:calc(84px + env(safe-area-inset-bottom));right:14px;width:44px;height:44px}
+ .inst{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:150;display:grid;grid-template-columns:56px 1fr;gap:12px 14px;align-items:center;padding:16px;background:#fff;box-shadow:0 16px 40px rgba(34,13,66,.3);border-top:4px solid var(--gold);animation:up .5s ease}
+ .inst[hidden]{display:none}
+ .inst img{border-radius:12px}
+ .inst-t b{display:block;font-family:var(--ff-h);font-size:1.25rem;color:var(--plum);line-height:1.2}
+ .inst-t span{font-size:.86rem;color:var(--muted);line-height:1.45;display:block;margin-top:2px}
+ .inst-a{grid-column:1/-1;display:flex;gap:10px}
+ .inst-a .btn{flex:1;padding:13px}
+ .inst-x{width:48px;border:1.5px solid var(--line);background:#fff;font-size:1.5rem;color:var(--muted);cursor:pointer;border-radius:0}
+ .lb{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+ .live-bar{font-size:.8rem}
+ /* app feel: snappier sections and comfortable touch targets */
+ .sec{padding:60px 0}
+ .btn{min-height:50px}
+ .acc summary{min-height:54px;align-items:center}
+}
+/* installed app: no browser chrome, so tidy the top */
+html.app .topbar{display:none}
+html.app header.site{padding-top:env(safe-area-inset-top)}
+html.app .inst-link{display:none}
+@media (max-width:768px){html.app header.site .hdr{min-height:60px}html.app .brand img{width:40px;height:40px}}
 /* link tiles */
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .tile{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;color:#fff;background:var(--plum)}
@@ -1086,7 +1126,7 @@ footer ul a{transition:all .3s;display:inline-block}
   <div><a class="f-logo" href="/"><img src="img/2020_08_ELL-logo-300x300.png" alt="Everlasting Life Christian Center logo" width="84" height="84" loading="lazy"></a>
    <p>A multicultural church with miracles, signs and wonders, led by Apostle Samuel Fatoki and Prophet Marcia Fatoki. Our purpose is to worship and exalt God, encourage Christians toward spiritual maturity and evangelize the world for Christ.</p>
    <div class="f-soc"><a href="https://www.facebook.com/everlastinglifeusa" target="_blank" rel="noopener" aria-label="Facebook"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></span></a><a href="https://www.instagram.com/everlastinglifecc/" target="_blank" rel="noopener" aria-label="Instagram"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8.2c-.1-1.6-.4-3-1.6-4.2S17.4 2.5 15.8 2.4C14.2 2.3 9.8 2.3 8.2 2.4 6.6 2.5 5.2 2.8 4 4S2.5 6.6 2.4 8.2c-.1 1.6-.1 6 0 7.6.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6 .1 7.6 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6 0-7.6zm-2 9.4a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.2.4s-4.1.1-5.2-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.2s-.1-4.1.4-5.2a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.2-.4s4.1-.1 5.2.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.2s.1 4.1-.4 5.2z"/></svg></span></a><a href="https://twitter.com/ELCC_Ministries" target="_blank" rel="noopener" aria-label="X (Twitter)"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></span></a><a href="https://www.youtube.com/channel/UCSyRebOQ-xezjt1BA8MX2bw" target="_blank" rel="noopener" aria-label="YouTube"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg></span></a></div></div>
-  <div><h4>Explore</h4><ul><li><a href="/plan-your-visit/">Plan Your Visit</a></li><li><a href="/about-us/">About Us</a></li><li><a href="/faith/">Our Faith</a></li><li><a href="/ministries/">Ministries</a></li><li><a href="/events/">Events</a></li><li><a href="/media/">Media</a></li><li><a href="/give/">Give Online</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="/plan-your-visit/">Plan Your Visit</a></li><li><a href="/about-us/">About Us</a></li><li><a href="/faith/">Our Faith</a></li><li><a href="/ministries/">Ministries</a></li><li><a href="/events/">Events</a></li><li><a href="/media/">Media</a></li><li><a href="/give/">Give Online</a></li><li><a href="#" class="inst-link">Install the App</a></li></ul></div>
   <div><h4>Service Times</h4><ul><li><b style="color:#fff">Sunday</b><br>Sunday School Bible Study, 10:00am<br>Worship Service, 11:00am</li><li><b style="color:#fff">Friday</b><br>Bible Study and Miracle Service, 7:30pm on Facebook Live</li></ul></div>
   <div><h4>Contact</h4><ul>
    <li>8930 Old Annapolis Rd., Suite G<br>Columbia, MD 21045</li>
@@ -1097,6 +1137,19 @@ footer ul a{transition:all .3s;display:inline-block}
  <div class="f-bot"><span>&copy; 2026 Everlasting Life Christian Center. All rights reserved.</span><span><a href="/connect/">Connect</a> &nbsp;&middot;&nbsp; <a href="/contact-us/">Contact Us</a></span></div>
 </div></footer>
 <button class="totop" aria-label="Back to top">&#9650;</button>
+<nav class="tabbar" aria-label="App">
+ <a href="/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3L12 3z"/></svg></span><span>Home</span></a>
+ <a href="/plan-your-visit/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><span>Visit</span></a>
+ <a href="/media/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Watch</span></a>
+ <a href="/events/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2zM7 12h5v5H7v-5z"/></svg></span><span>Events</span></a>
+ <a href="/give/" class="tb-give"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.4 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.4z"/></svg></span><span>Give</span></a>
+ <button type="button" class="tb-more" aria-label="More pages"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg></span><span>More</span></button>
+</nav>
+<div class="inst" id="instSheet" hidden role="dialog" aria-label="Install the app">
+ <img src="icon-192.png" alt="" width="56" height="56">
+ <div class="inst-t"><b>Get the Everlasting Life app</b><span id="instMsg">Add it to your home screen for quick access to services, messages and giving.</span></div>
+ <div class="inst-a"><button type="button" class="btn btn-gold" id="instGo"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.2l3.6-3.6L18 10l-6 6-6-6 1.4-1.4 3.6 3.6V3zM4 19h16v2H4v-2z"/></svg></span> Install</button><button type="button" class="inst-x" id="instX" aria-label="Not now">&times;</button></div>
+</div>
 <script>
 (function(){
 
@@ -1164,6 +1217,22 @@ footer ul a{transition:all .3s;display:inline-block}
   window.location.href='mailto:info@everlastinglife.org?subject='+encodeURIComponent(subj(d))+'&body='+encodeURIComponent(lines(d));fm.querySelector('.note').textContent=msg(d)})}
  mailForm('newsForm',function(d){return 'Please add me to the mailing list'},function(d){return 'Name: '+d.get('name')+'\nEmail: '+d.get('email')},function(d){return 'Thank you, '+d.get('name')+'. Your email app will open so you can send your sign-up.'});
  mailForm('visitForm',function(d){return 'Planning a visit: '+d.get('name')},function(d){return 'Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nPhone: '+(d.get('phone')||'')+'\nVisiting: '+d.get('when')+'\nNumber of people: '+d.get('party')+'\nChildren coming: '+d.get('kids')},function(d){return 'Thank you, '+d.get('name')+'. Your email app will open so you can let the church know you are coming.'});
+ /* ===== app: service worker, install prompt, app mode ===== */
+ var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ if(standalone)document.documentElement.classList.add('app');
+ if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+ var deferredPrompt=null,sheet=document.getElementById('instSheet'),isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!window.MSStream;
+ function dismissed(){try{return localStorage.getItem('elcc-install-no')==='1'}catch(e){return false}}
+ function showSheet(force){if(!sheet||standalone)return;if(!force&&(dismissed()||innerWidth>768))return;
+  if(isIOS&&!deferredPrompt){document.getElementById('instMsg').innerHTML='On iPhone: tap the <b>Share</b> button in Safari, then <b>Add to Home Screen</b>.';document.getElementById('instGo').style.display='none'}
+  sheet.hidden=false}
+ window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;setTimeout(function(){showSheet(false)},4000)});
+ if(isIOS&&!standalone)setTimeout(function(){showSheet(false)},5000);
+ if(sheet){document.getElementById('instX').addEventListener('click',function(){sheet.hidden=true;try{localStorage.setItem('elcc-install-no','1')}catch(e){}});
+  document.getElementById('instGo').addEventListener('click',function(){if(deferredPrompt){deferredPrompt.prompt();deferredPrompt.userChoice.then(function(){deferredPrompt=null;sheet.hidden=true})}else{document.getElementById('instMsg').innerHTML='Open your browser menu and choose <b>Install app</b> or <b>Add to Home screen</b>.'}})}
+ document.querySelectorAll('.inst-link').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();if(deferredPrompt){deferredPrompt.prompt()}else{showSheet(true);if(sheet&&innerWidth>768){sheet.style.display='grid';sheet.style.position='fixed';sheet.style.left='auto';sheet.style.right='20px';sheet.style.bottom='20px';sheet.style.maxWidth='380px';sheet.style.gridTemplateColumns='56px 1fr';sheet.style.background='#fff';sheet.style.padding='16px';sheet.style.boxShadow='0 16px 40px rgba(34,13,66,.3)';sheet.style.zIndex='150'}}})});
+ window.addEventListener('appinstalled',function(){if(sheet)sheet.hidden=true});
+ var more=document.querySelector('.tb-more');if(more)more.addEventListener('click',function(){document.querySelector('.burger').click()});
  /* YouTube: load the player only on click (faster pages) */
  document.querySelectorAll('.yt').forEach(function(el){el.addEventListener('click',function(){var id=el.dataset.id;el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="'+(el.dataset.title||'Video')+'" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>'},{once:true})});
  /* tabs */
@@ -1187,7 +1256,7 @@ footer ul a{transition:all .3s;display:inline-block}
 /* Page router: every page lives in this one file. Links keep the live-site paths (/about-us/, /faith/ ...);
    clicking one shows that page and sets the address to #about-us, #faith ... so each page can be bookmarked. */
 (function(){
- var pgs=[].slice.call(document.querySelectorAll('.pg')),navA=[].slice.call(document.querySelectorAll('nav.main a'));
+ var pgs=[].slice.call(document.querySelectorAll('.pg')),navA=[].slice.call(document.querySelectorAll('nav.main a, .tabbar a'));
  var canon=document.querySelector('link[rel=canonical]'),md=document.querySelector('meta[name=description]');
  function bySlug(s){for(var k=0;k<pgs.length;k++)if(pgs[k].dataset.slug===s)return pgs[k];return null}
  function byPath(p){for(var k=0;k<pgs.length;k++)if(pgs[k].dataset.path===p)return pgs[k];return null}
